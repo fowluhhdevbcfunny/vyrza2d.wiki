@@ -1,5 +1,3 @@
-# Graphics
-
 Rendering graphics in FowlJS is easy if you know what you're doing, but if you don't, you're gonna need to learn.
 
 ### Shapes
